@@ -13,7 +13,7 @@
     "@fortawesome/fontawesome-svg-core": "1.2.29",
     "@fortawesome/free-solid-svg-icons": "5.13.1",
     "@fortawesome/react-fontawesome": "0.1.11",
-    "axios": "^1.20.0",
+    "axios": "^1.22.0",
     "connected-react-router": "6.8.0",
     "countries-list": "2.5.4",
     "country-currency-map": "2.1.7",
